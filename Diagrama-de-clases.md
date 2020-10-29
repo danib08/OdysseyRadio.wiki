@@ -1,1 +1,1 @@
-Digrama de clases de Odyssey Radio 
+Diagrama de clases de Odyssey Radio 
